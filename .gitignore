@@ -1,0 +1,13 @@
+# Ignore cached static API from eleventy-cache-assets
+.cache
+
+# DS_Store
+.DS_Store
+
+# VS Code cache
+.vscode
+
+# Transfer large files manually using scp
+/files/large
+*.mp4
+*.gif
