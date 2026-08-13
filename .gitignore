@@ -11,3 +11,7 @@
 /files/large
 *.mp4
 *.gif
+
+# From dartmouth server
+.htaccess
+cs50
